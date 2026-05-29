@@ -169,18 +169,9 @@ streamlit run app/main.py
 
 # Authors
 
--[@rushikesh-pinge](https://github.com/rushikesh-pinge)
-
 -[@DarshanPatidar11](https://github.com/DarshanPatidar11)
 
 -[@gagandeep5724](https://github.com/gagandeep5724)
 
--[@Sakshi-Kumari-113](https://github.com/Sakshi-Kumari-113)
-
--[@DeepakPrajapati25](https://github.com/DeepakPrajapati25)
 
 
-
-# Feedback
-
-If you have any feedback, please reach out to us at deepak.prajapati@iitg.ac.in
